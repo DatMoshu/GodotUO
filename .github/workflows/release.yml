@@ -109,7 +109,7 @@ jobs:
           Move-Item tpz/templates/* $dest -Force
           Remove-Item godot.zip, templates.zip -Force
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
             8.0.x
@@ -226,7 +226,7 @@ jobs:
       - uses: android-actions/setup-android@v4
         with:
           packages: 'platform-tools build-tools;35.0.1 platforms;android-35'
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
             8.0.x
